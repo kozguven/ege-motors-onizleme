@@ -1,0 +1,254 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Araçlar | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body data-sayfa="araclar">
+<a class="sr" href="#icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="side" id="menu" aria-label="Ana menü">
+  <a class="logo" href="index.html" style="text-decoration:none"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="3" fill="#0A6FB8"/><path d="M5 19c3-1.6 5-1.6 7 0s4 1.6 6 0 4-1.6 7 0" fill="none" stroke="#fff" stroke-width="2"/><path d="M7 13.5h9l3-4h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ege Motors</b><small>Filo ve kiralama</small></span></a>
+  <ul class="nav"><li><a href="index.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Ana panel</span></a></li><li><a href="araclar.html" aria-current="page"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span><span class="say">50</span></a></li><li><a href="kiralamalar.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h9l3 3v11H4z"/><path d="M7 9h6M7 12h6M7 15h3"/></svg><span>Kiralamalar</span><span class="say">31</span></a></li><li><a href="kiralama-yeni.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Yeni kiralama</span></a></li><li><a href="iade.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6L3 10l4 4"/><path d="M3 10h9a5 5 0 010 10"/></svg><span>İade al</span><span class="say">1</span></a></li><li><a href="bakim.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span><span class="say uyari" title="Bakımda ve arızalı">4</span></a></li><li><a href="stok.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l7-3 7 3v8l-7 3-7-3z"/><path d="M3 6l7 3 7-3M10 9v8"/></svg><span>Stok</span><span class="say uyari" title="Minimumun altında">1</span></a></li><li><a href="finans.html" class="finans-l"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v14M7 17c5 0 8-3 8-7M4 9l7-3M4 12l7-3"/></svg><span>Finans</span><span class="say hata yalniz-para" title="Geciken ödeme">2</span><span class="kilit yalniz-bakimci">kapalı</span></a></li><li class="grup"><a href="mobil.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="8" height="16" rx="1.5"/><path d="M9 15h2"/></svg><span>Tablet ve telefon</span></a></li></ul>
+  <div class="kim"><b id="kim-ad">Ali Bey</b><span id="kim-rol">Yönetici</span></div>
+</aside>
+<div class="perde" data-menu-kapat></div>
+<div class="ana">
+<header class="ust">
+  <button class="menu-ac" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+  </button>
+  <span class="marka-k gizle-masa">Ege Motors</span>
+  <form class="ara" role="search" action="araclar.html">
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+    <label class="sr" for="plaka-ara">Plaka, müşteri ya da sözleşme no ara</label>
+    <input id="plaka-ara" name="q" type="search" placeholder="Plaka, müşteri, sözleşme no" autocomplete="off">
+    <kbd title="Kısayol">/</kbd>
+  </form>
+  <span class="bosluk"></span>
+  <span class="saat">03.12.2026 Perşembe 14:32</span>
+  <label class="rol"><span>Görünüm</span>
+    <select id="rol" aria-label="Rol görünümü">
+      <option value="yonetici">Yönetici</option>
+      <option value="muhasebe">Muhasebe</option>
+      <option value="bakimci">Bakımcı</option>
+    </select>
+  </label>
+</header>
+<section class="sayac" aria-label="Filo sayacı">
+  <div class="sayac-ust">
+    <a class="hucre" href="araclar.html#kirada"><span class="deger">36</span><span class="ad"><span class="d d-kira">Kirada</span></span></a>
+    <a class="hucre" href="araclar.html#musait"><span class="deger">6</span><span class="ad"><span class="d d-musait">Müsait</span></span></a>
+    <a class="hucre" href="araclar.html#rezerve"><span class="deger">2</span><span class="ad"><span class="d d-rez">Rezerve</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">3</span><span class="ad"><span class="d d-bakim">Bakımda</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">1</span><span class="ad"><span class="d d-ariza">Arızalı</span></span></a>
+    <a class="hucre" href="kiralamalar.html"><span class="deger">1 / 1</span><span class="ad">Bugün teslim / iade</span></a>
+    <div class="hucre"><span class="deger">%75</span><span class="ad">Doluluk <small>(36 / 48)</small></span></div>
+    <a class="hucre sag yalniz-para" href="finans.html"><span class="deger hata-y">2</span><span class="ad">Geciken ödeme</span></a>
+    <a class="hucre para-h yalniz-para" href="finans.html"><span class="deger num">45.500 TL</span><span class="ad">Aralık açık alacak</span></a>
+  </div>
+  <div class="filo-serit" role="img" aria-label="Hizmetteki 48 araç: 36 kirada, 6 müsait, 2 rezerve, 3 bakımda, 1 arızalı"><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="z"></i><i class="z"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="a"></i><span>Her kare bir araç, son güncelleme 14:32</span></div>
+</section>
+<main class="icerik" id="icerik">
+<div class="baslik">
+  <h1>Araçlar<span class="alt">48 motosiklet ve 2 ticari araç. Satırı seçince sağda özet açılır, plakaya tıklayınca araç kartı.</span></h1>
+  <div class="eylemler">
+    <button class="btn" type="button">Excel'e aktar</button>
+    <button class="btn ana-b" type="button">Araç ekle</button>
+  </div>
+</div>
+
+<div class="masa">
+  <section class="panel">
+    <div class="sekmeler" role="tablist" aria-label="Araç tipi">
+      <button role="tab" aria-selected="true" aria-controls="t-tum" id="s-tum">Tümü <span class="num muted">50</span></button>
+      <button role="tab" aria-selected="false" aria-controls="t-tum" tabindex="-1">Motosiklet <span class="num muted">48</span></button>
+      <button role="tab" aria-selected="false" aria-controls="t-tum" tabindex="-1">Ticari <span class="num muted">2</span></button>
+    </div>
+    <div class="arac-cubugu" data-grup="arac-govde" aria-label="Durum filtresi">
+      <button class="filtre" type="button" aria-pressed="true" data-filtre="">Tümü</button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="kira"><span class="d d-kira">Kirada</span><span class="num">36</span></button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="musait"><span class="d d-musait">Müsait</span><span class="num">6</span></button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="rez"><span class="d d-rez">Rezerve</span><span class="num">2</span></button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="bakim"><span class="d d-bakim">Bakımda</span><span class="num">3</span></button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="ariza"><span class="d d-ariza">Arızalı</span><span class="num">1</span></button>
+      <button class="filtre" type="button" aria-pressed="false" data-filtre="sat"><span class="d d-sat">Satıldı</span><span class="num">2</span></button>
+    </div>
+    <div id="t-tum" role="tabpanel" aria-labelledby="s-tum">
+    <table class="tablo kartlas">
+      <thead><tr>
+        <th><button type="button">Plaka <span class="ok-s" aria-label="artan sıralı">&#9650;</span></button></th>
+        <th><button type="button">Durum</button></th>
+        <th>Araç</th>
+        <th class="r"><button type="button">Km</button></th>
+        <th>Kiracı</th>
+        <th class="r gizle-tablet">Sonraki bakım</th>
+        <th>Belge</th>
+        <th class="r yalniz-para">Aylık</th>
+      </tr></thead>
+      <tbody id="arac-govde">
+        <tr class="secili" data-durum="kira" data-detay='{"plaka":"34 EGM 101","model":"Honda PCX 125, 2024, beyaz","foto":"../assets/img/pcx-beyaz.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Murat Kaya","km":"18.420 km","bakim":"21.000 km (2.580 km kaldı)","belge":"Kasko 31.12.2026","ucret":"7.500 TL / ay","link":"arac.html"}'>
+          <td class="bas"><a class="plaka" href="arac.html">34 EGM 101</a></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Honda PCX 125 <span class="muted">2024</span></td>
+          <td class="r num" data-e="Km">18.420</td>
+          <td data-e="Kiracı">Murat Kaya</td>
+          <td class="r num gizle-tablet yok-tel">21.000</td>
+          <td data-e="Belge"><span class="uyari-y">Kasko 28 gün</span></td>
+          <td class="r num yalniz-para yok-tel">7.500 TL</td>
+        </tr>
+        <tr data-durum="kira" data-detay='{"plaka":"34 EGM 102","model":"Honda PCX 125, 2024, siyah","foto":"../assets/img/pcx-siyah.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Yıldız Kurye Ltd. Şti. (3 araçlı sözleşme)","km":"21.050 km","bakim":"21.000 km (50 km geçti)","belge":"Sorun yok","ucret":"7.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 102</span></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Honda PCX 125 <span class="muted">2024</span></td>
+          <td class="r num" data-e="Km">21.050</td>
+          <td data-e="Kiracı">Yıldız Kurye Ltd.</td>
+          <td class="r num gizle-tablet yok-tel"><span class="hata-y">21.000</span></td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel">7.000 TL</td>
+        </tr>
+        <tr data-durum="kira" data-detay='{"plaka":"34 EGM 103","model":"Honda PCX 125, 2023, gri","foto":"../assets/img/pcx-siyah.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Yıldız Kurye Ltd. Şti. (3 araçlı sözleşme)","km":"34.880 km","bakim":"36.000 km (1.120 km kaldı)","belge":"<span class=\"hata-y\">Trafik sigortası 10.12.2026</span>","ucret":"7.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 103</span></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Honda PCX 125 <span class="muted">2023</span></td>
+          <td class="r num" data-e="Km">34.880</td>
+          <td data-e="Kiracı">Yıldız Kurye Ltd.</td>
+          <td class="r num gizle-tablet yok-tel">36.000</td>
+          <td data-e="Belge"><span class="hata-y">Sigorta 7 gün</span></td>
+          <td class="r num yalniz-para yok-tel">7.000 TL</td>
+        </tr>
+        <tr data-durum="musait" data-detay='{"plaka":"34 EGM 104","model":"Yamaha NMAX 155, 2024, mavi","foto":"../assets/img/nmax-mavi.jpg","durum":"<span class=\"d d-musait\">Müsait</span>","kiraci":"Yok","km":"12.300 km","bakim":"15.000 km (2.700 km kaldı)","belge":"Sorun yok","ucret":"Liste fiyatı 7.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 104</span></td>
+          <td data-e="Durum"><span class="d d-musait">Müsait</span></td>
+          <td class="model" data-e="Araç">Yamaha NMAX 155 <span class="muted">2024</span></td>
+          <td class="r num" data-e="Km">12.300</td>
+          <td data-e="Kiracı" class="muted">Yok</td>
+          <td class="r num gizle-tablet yok-tel">15.000</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel muted">7.000 TL</td>
+        </tr>
+        <tr data-durum="bakim" data-detay='{"plaka":"34 EGM 105","model":"Honda Dio 110, 2023, kırmızı","foto":"../assets/img/dio-kirmizi.jpg","durum":"<span class=\"d d-bakim\">Bakımda</span>","kiraci":"Yok","km":"27.640 km","bakim":"Atölyede: arka lastik ve balata","belge":"Sorun yok","ucret":"5.000 TL / ay","link":"bakim.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 105</span></td>
+          <td data-e="Durum"><span class="d d-bakim">Bakımda</span></td>
+          <td class="model" data-e="Araç">Honda Dio 110 <span class="muted">2023</span></td>
+          <td class="r num" data-e="Km">27.640</td>
+          <td data-e="Kiracı" class="muted">Arka lastik, balata</td>
+          <td class="r num gizle-tablet yok-tel">Atölyede</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel">5.000 TL</td>
+        </tr>
+        <tr data-durum="rez" data-detay='{"plaka":"34 EGM 106","model":"Honda Activa 125, 2024, beyaz","foto":"../assets/img/activa-beyaz.jpg","durum":"<span class=\"d d-rez\">Rezerve</span>","kiraci":"Mehmet Çelik, 05.12.2026 teslim","km":"9.870 km","bakim":"12.000 km (2.130 km kaldı)","belge":"Sorun yok","ucret":"6.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 106</span></td>
+          <td data-e="Durum"><span class="d d-rez">Rezerve</span></td>
+          <td class="model" data-e="Araç">Honda Activa 125 <span class="muted">2024</span></td>
+          <td class="r num" data-e="Km">9.870</td>
+          <td data-e="Kiracı">Mehmet Çelik <span class="muted num">05.12</span></td>
+          <td class="r num gizle-tablet yok-tel">12.000</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel">6.000 TL</td>
+        </tr>
+        <tr data-durum="kira" data-detay='{"plaka":"34 EGM 107","model":"Honda Forza 250, 2023, gri","foto":"../assets/img/forza-gri.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Emre Şahin","km":"15.200 km","bakim":"18.000 km (2.800 km kaldı)","belge":"Trafik sigortası 02.01.2027","ucret":"12.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 107</span></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Honda Forza 250 <span class="muted">2023</span></td>
+          <td class="r num" data-e="Km">15.200</td>
+          <td data-e="Kiracı">Emre Şahin</td>
+          <td class="r num gizle-tablet yok-tel">18.000</td>
+          <td data-e="Belge"><span class="uyari-y">Sigorta 30 gün</span></td>
+          <td class="r num yalniz-para yok-tel">12.000 TL</td>
+        </tr>
+        <tr data-durum="ariza" data-detay='{"plaka":"34 EGM 108","model":"Honda Dio 110, 2022, siyah","foto":"../assets/img/dio-kirmizi.jpg","durum":"<span class=\"d d-ariza\">Arızalı</span>","kiraci":"Yok","km":"41.300 km","bakim":"Şanzıman kayışı koptu, parça dışarıdan alındı","belge":"Sorun yok","ucret":"5.000 TL / ay","link":"bakim.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 108</span></td>
+          <td data-e="Durum"><span class="d d-ariza">Arızalı</span></td>
+          <td class="model" data-e="Araç">Honda Dio 110 <span class="muted">2022</span></td>
+          <td class="r num" data-e="Km">41.300</td>
+          <td data-e="Kiracı" class="muted">Şanzıman kayışı</td>
+          <td class="r num gizle-tablet yok-tel">Atölyede</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel">5.000 TL</td>
+        </tr>
+        <tr data-durum="kira" data-detay='{"plaka":"34 EGM 109","model":"Yamaha NMAX 155, 2023, siyah","foto":"../assets/img/nmax-mavi.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Serkan Aydın, <span class=\"hata-y\">ödeme 4 gün gecikti</span>","km":"28.900 km","bakim":"30.000 km (1.100 km kaldı)","belge":"Sorun yok","ucret":"7.500 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 109</span></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Yamaha NMAX 155 <span class="muted">2023</span></td>
+          <td class="r num" data-e="Km">28.900</td>
+          <td data-e="Kiracı">Serkan Aydın <span class="hata-y yalniz-para">4 gün gecikme</span></td>
+          <td class="r num gizle-tablet yok-tel">30.000</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel">7.500 TL</td>
+        </tr>
+        <tr data-durum="sat" data-detay='{"plaka":"34 EGM 110","model":"Honda Activa 125, 2022, mavi","foto":"../assets/img/activa-beyaz.jpg","durum":"<span class=\"d d-sat\">Satıldı</span>","kiraci":"Satış 14.10.2026","km":"38.100 km","bakim":"Yok","belge":"Arşivde","ucret":"Alış 68.000, satış 61.000, kira getirisi 84.000 TL","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 EGM 110</span></td>
+          <td data-e="Durum"><span class="d d-sat">Satıldı</span></td>
+          <td class="model" data-e="Araç">Honda Activa 125 <span class="muted">2022</span></td>
+          <td class="r num" data-e="Km">38.100</td>
+          <td data-e="Kiracı" class="muted">14.10.2026 satıldı</td>
+          <td class="r num gizle-tablet yok-tel muted">Yok</td>
+          <td data-e="Belge" class="muted">Arşivde</td>
+          <td class="r num yalniz-para yok-tel muted">Yok</td>
+        </tr>
+        <tr data-durum="kira" data-detay='{"plaka":"34 AEG 512","model":"Fiat Doblo Cargo, 2022, beyaz","foto":"../assets/img/doblo-beyaz.jpg","durum":"<span class=\"d d-kira\">Kirada</span>","kiraci":"Ataşehir Market Zinciri","km":"96.400 km","bakim":"100.000 km (3.600 km kaldı)","belge":"<span class=\"uyari-y\">Muayene 18.12.2026</span>","ucret":"28.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 AEG 512</span></td>
+          <td data-e="Durum"><span class="d d-kira">Kirada</span></td>
+          <td class="model" data-e="Araç">Fiat Doblo Cargo <span class="muted">2022</span></td>
+          <td class="r num" data-e="Km">96.400</td>
+          <td data-e="Kiracı">Ataşehir Market Zinciri</td>
+          <td class="r num gizle-tablet yok-tel">100.000</td>
+          <td data-e="Belge"><span class="uyari-y">Muayene 15 gün</span></td>
+          <td class="r num yalniz-para yok-tel">28.000 TL</td>
+        </tr>
+        <tr data-durum="musait" data-detay='{"plaka":"34 AEG 513","model":"Fiat Doblo Combi, 2021, beyaz","foto":"../assets/img/doblo-beyaz.jpg","durum":"<span class=\"d d-musait\">Müsait</span>","kiraci":"Bugün 15:30 Mehmet Çelik teslim alacak","km":"121.700 km","bakim":"125.000 km (3.300 km kaldı)","belge":"Sorun yok","ucret":"Liste fiyatı 26.000 TL / ay","link":"arac.html"}'>
+          <td class="bas"><span class="plaka">34 AEG 513</span></td>
+          <td data-e="Durum"><span class="d d-musait">Müsait</span></td>
+          <td class="model" data-e="Araç">Fiat Doblo Combi <span class="muted">2021</span></td>
+          <td class="r num" data-e="Km">121.700</td>
+          <td data-e="Kiracı" class="muted">Bugün teslim</td>
+          <td class="r num gizle-tablet yok-tel">125.000</td>
+          <td data-e="Belge" class="muted">Tamam</td>
+          <td class="r num yalniz-para yok-tel muted">26.000 TL</td>
+        </tr>
+      </tbody>
+    </table>
+    </div>
+    <div class="panel-not">12 / 50 araç gösteriliyor. Sütun başlığına tıklayarak sıralanır; <kbd>/</kbd> ile plaka aranır.</div>
+  </section>
+
+  <aside class="panel detay" aria-label="Seçili araç">
+    <img class="foto" data-alan="foto" src="../assets/img/pcx-beyaz.jpg" alt="Seçili aracın fotoğrafı">
+    <div class="panel-b"><h2 class="plaka" data-alan="plaka">34 EGM 101</h2><span data-alan="durum"><span class="d d-kira">Kirada</span></span></div>
+    <div class="panel-g">
+      <dl class="kv">
+        <dt>Araç</dt><dd data-alan="model">Honda PCX 125, 2024, beyaz</dd>
+        <dt>Kiracı</dt><dd data-alan="kiraci">Murat Kaya</dd>
+        <dt>Km</dt><dd class="num" data-alan="km">18.420 km</dd>
+        <dt>Sonraki bakım</dt><dd data-alan="bakim">21.000 km (2.580 km kaldı)</dd>
+        <dt>Belge</dt><dd data-alan="belge">Kasko 31.12.2026</dd>
+        <dt class="yalniz-para">Ücret</dt><dd class="yalniz-para" data-alan="ucret">7.500 TL / ay</dd>
+      </dl>
+    </div>
+    <div class="adim-alt" style="background:#fff">
+      <a class="btn" data-alan="link" href="arac.html">Araç kartını aç</a>
+      <a class="btn" href="bakim.html">Bakım gir</a>
+    </div>
+  </aside>
+</div>
+
+</main>
+<footer class="alt-bilgi">Tasarım önizlemesi · Webizmo</footer>
+</div>
+</div>
+<nav class="alt-nav" aria-label="Hızlı menü"><a href="index.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Panel</span></a><a href="araclar.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span></a><a href="kiralama-yeni.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Kirala</span></a><a href="bakim.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span></a><button type="button" class="menu-ac2" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg><span>Menü</span></button></nav>
+<div class="ekranlar">
+  <div class="ekranlar-liste" id="ekranlar-liste" hidden><a href="index.html">Ana panel</a><a href="araclar.html" aria-current="page">Araç listesi</a><a href="arac.html">Araç kartı (34 EGM 101)</a><a href="kiralama-yeni.html">Yeni kiralama</a><a href="kiralamalar.html">Aktif kiralamalar</a><a href="iade.html">İade al</a><a href="bakim.html">Bakım</a><a href="stok.html">Stok</a><a href="finans.html">Finans</a><a href="mobil.html">Tablet ve telefon</a><hr><a href="../index.html">Tüm seçeneklere dön</a></div>
+  <button type="button" aria-expanded="false" aria-controls="ekranlar-liste">Ekranlar</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

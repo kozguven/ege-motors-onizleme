@@ -1,0 +1,152 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B6E6E">
+<title>Ana panel | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-sayfa="panel">
+<main>
+
+  <section class="karsilama" aria-labelledby="selam">
+    <div>
+      <h1 id="selam">Günaydın Ali Bey</h1>
+      <p class="tarih">Perşembe, 03.12.2026. Bugün 2 teslim, 1 iade var.</p>
+    </div>
+    <nav class="hizli" aria-label="Hızlı işlemler">
+      <a class="h-yeni" href="kiralama-yeni.html"><span data-i="arti"></span>Yeni kiralama</a>
+      <a href="bakim.html"><span data-i="bakim"></span>Bakım gir</a>
+      <a href="kiralamalar.html#kimdeydi"><span data-i="ara"></span>Plaka sorgula</a>
+    </nav>
+  </section>
+
+  <section class="bolum" aria-labelledby="bugun-b">
+    <div class="bolum-bas"><h2 id="bugun-b">Bugün yapılacaklar</h2><a href="kiralamalar.html">Tüm kiralamalar</a></div>
+    <div class="serit" tabindex="0" aria-label="Bugünün teslim ve iadeleri, yana kaydırın">
+      <a class="bugun teslim" href="kiralama-yeni.html?adim=3">
+        <span class="bugun-tur"><span data-i="anahtar"></span>Teslim</span>
+        <span class="bugun-saat">14:00</span>
+        <span class="plaka"><span>34 EGM 116</span></span>
+        <span>Mehmet Çelik, Honda PCX 125, aylık</span>
+      </a>
+      <a class="bugun iade" href="iade.html">
+        <span class="bugun-tur"><span data-i="degistir"></span>İade</span>
+        <span class="bugun-saat">16:30</span>
+        <span class="plaka"><span>34 EGM 115</span></span>
+        <span>Cem Aksoy, Honda PCX 125, 30 gün doldu</span>
+      </a>
+      <a class="bugun teslim" href="kiralama-yeni.html">
+        <span class="bugun-tur"><span data-i="anahtar"></span>Teslim</span>
+        <span class="bugun-saat">17:15</span>
+        <span class="plaka"><span>34 EGM 104</span></span>
+        <span>Deniz Kaplan, Yamaha NMAX 155, haftalık</span>
+      </a>
+      <a class="bugun rezerve" href="arac.html">
+        <span class="bugun-tur"><span data-i="takvim"></span>Rezerve, 05.12</span>
+        <span class="bugun-saat">Cumartesi</span>
+        <span class="plaka"><span>34 EGM 106</span></span>
+        <span>Yıldız Kurye Ltd., 4. motor, Honda Activa 125</span>
+      </a>
+    </div>
+  </section>
+
+  <div class="ikili">
+    <div>
+      <section class="bolum" aria-labelledby="filo-b">
+        <div class="kart">
+          <div class="bolum-bas"><h2 id="filo-b">Filo şu an</h2><a href="araclar.html">Araç listesi</a></div>
+          <p class="ince">Her kare bir motosiklet. Renk, aracın bugünkü durumu.</p>
+          <div class="otopark" data-otopark="kirada:36,rezerve:2,musait:6,bakimda:3,arizali:1" role="img" aria-label="48 motosiklet: 36 kirada, 6 müsait, 2 rezerve, 3 bakımda, 1 arızalı"></div>
+          <div class="lejant">
+            <span class="durum"><b>36</b>Kirada</span>
+            <span class="durum d-musait"><b>6</b>Müsait</span>
+            <span class="durum d-rezerve"><b>2</b>Rezerve</span>
+            <span class="durum d-bakimda"><b>3</b>Bakımda</span>
+            <span class="durum d-arizali"><b>1</b>Arızalı</span>
+          </div>
+          <p class="ince" style="margin-top:12px">Ticari: 2 Fiat Doblo, biri kirada, biri müsait. Bu yıl satılan: 2 motosiklet.</p>
+        </div>
+      </section>
+
+      <section class="bolum" aria-labelledby="gecik-b">
+        <div class="bolum-bas"><h2 id="gecik-b">Geciken ödemeler</h2><a class="para" href="finans.html">Cari hesaplar</a></div>
+        <ul class="satirlar">
+          <li class="satir">
+            <div>
+              <div class="ust-satir"><b>Serkan Aydın</b><span class="plaka"><span>34 EGM 109</span></span></div>
+              <p class="ince">Ödeme günü 29.11.2026, 4 gün geçti</p>
+            </div>
+            <div class="sag"><span class="tutar eksi para">7.500 TL</span></div>
+            <div class="alt dugme-sira">
+              <a class="dugme dugme-kum dugme-kucuk" href="tel:+905321112233"><span data-i="telefon"></span>Ara</a>
+              <a class="dugme dugme-acik dugme-kucuk para" href="finans.html#tahsilat">Tahsilat gir</a>
+            </div>
+          </li>
+          <li class="satir">
+            <div>
+              <div class="ust-satir"><b>Burak Demir</b><span class="plaka"><span>34 EGM 114</span></span></div>
+              <p class="ince">Ödeme günü 24.11.2026, 9 gün geçti</p>
+            </div>
+            <div class="sag"><span class="tutar eksi para">5.000 TL</span></div>
+            <div class="alt dugme-sira">
+              <a class="dugme dugme-kum dugme-kucuk" href="tel:+905334445566"><span data-i="telefon"></span>Ara</a>
+              <a class="dugme dugme-acik dugme-kucuk para" href="finans.html#tahsilat">Tahsilat gir</a>
+            </div>
+          </li>
+        </ul>
+      </section>
+    </div>
+
+    <div>
+      <section class="bolum" aria-labelledby="ay-b">
+        <div class="kart kart-tur para">
+          <h2 id="ay-b">Aralık kirası</h2>
+          <p class="ince" style="margin-top:4px">Dönem başında yazılan kira ve bugüne kadar gelen para</p>
+          <div class="tahsil-cubuk" role="img" aria-label="Yazılan kiranın yüzde 84'ü tahsil edildi"><span style="width:84%"></span></div>
+          <div class="rakamlar" style="margin-top:12px">
+            <div><p class="ince">Tahsil edilen</p><p class="tutar-buyuk">241.000 TL</p></div>
+            <div><p class="ince">Yazılan kira</p><p class="tutar-buyuk">286.500 TL</p></div>
+          </div>
+          <p style="margin-top:12px;font-weight:600">Açık alacak 45.500 TL</p>
+          <p class="rol-notu" style="color:#D5E9E5"><span data-i="kilit"></span>Bu kartı yalnız yönetici ve muhasebe görür.</p>
+        </div>
+        <p class="kilit-not"><span data-i="kilit"></span>Para bilgileri bakımcı ekranında gizli.</p>
+      </section>
+
+      <section class="bolum" aria-labelledby="belge-b">
+        <div class="bolum-bas"><h2 id="belge-b">Biten belgeler</h2></div>
+        <ul class="satirlar">
+          <li class="satir"><div><div class="ust-satir"><span class="plaka"><span>34 EGM 103</span></span><b>Trafik sigortası</b></div><p class="ince">Bitiş 10.12.2026</p></div><span class="etiket etiket-uyari">7 gün</span></li>
+          <li class="satir"><div><div class="ust-satir"><span class="plaka"><span>34 AEG 512</span></span><b>Muayene</b></div><p class="ince">Bitiş 18.12.2026</p></div><span class="etiket etiket-uyari">15 gün</span></li>
+          <li class="satir"><div><div class="ust-satir"><span class="plaka"><span>34 EGM 107</span></span><b>Kasko</b></div><p class="ince">Bitiş 02.01.2027</p></div><span class="etiket">30 gün</span></li>
+        </ul>
+      </section>
+
+      <section class="bolum" aria-labelledby="depo-b">
+        <div class="bolum-bas"><h2 id="depo-b">Depozito iadesi bekleyen</h2></div>
+        <ul class="satirlar">
+          <li class="satir satir-kum"><div><b>Ahmet Koç</b><p class="ince">İade günü 08.12.2026</p></div><span class="tutar para">2.000 TL</span></li>
+          <li class="satir satir-kum"><div><b>Cem Aksoy</b><p class="ince">Bugünkü iadeden sonra, 18.12.2026</p></div><span class="tutar para">1.250 TL</span></li>
+        </ul>
+      </section>
+
+      <section class="bolum" aria-labelledby="stok-b">
+        <div class="bolum-bas"><h2 id="stok-b">Azalan parçalar</h2><a href="stok.html">Stok</a></div>
+        <ul class="satirlar">
+          <li class="satir"><div><b>Dio arka balata</b><p class="ince">En az 5 olmalı</p></div><span class="etiket etiket-uyari">3 adet</span></li>
+          <li class="satir"><div><b>Kayış PCX</b><p class="ince">En az 2 olmalı</p></div><span class="etiket etiket-uyari">2 adet</span></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

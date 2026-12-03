@@ -1,0 +1,141 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B6E6E">
+<title>Finans | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-sayfa="finans">
+<main>
+  <div class="kilit-not kilit-buyuk"><span data-i="kilit"></span><div><b>Bu ekran muhasebe ve yöneticiye açık.</b><p>Bakımcı hesabıyla finans bilgileri görünmez. Üstten Muhasebe ya da Yönetici seçin.</p></div></div>
+
+  <div class="para">
+  <div class="sayfa-bas">
+    <div><h1>Finans</h1><p>Aralık 2026. Kayıt silinmez; yanlış kayıt ters kayıtla düzeltilir.</p></div>
+    <div class="dugme-sira">
+      <a class="dugme" href="#tahsilat"><span data-i="kasa"></span>Tahsilat gir</a>
+      <a class="dugme dugme-acik" href="#virman"><span data-i="virman"></span>Virman</a>
+    </div>
+  </div>
+
+  <div class="rakamlar rakamlar-4">
+    <div class="rakam rakam-tur"><p>Garanti BBVA işletme</p><p class="tutar-buyuk">412.350 TL</p></div>
+    <div class="rakam"><p>Nakit kasa</p><p class="tutar-buyuk">18.200 TL</p></div>
+    <div class="rakam rakam-kum"><p>Depozito emanette</p><p class="tutar-buyuk">72.000 TL</p><p class="ince">Gelir değil, iade edilecek</p></div>
+    <div class="rakam"><p>Açık alacak</p><p class="tutar-buyuk eksi">45.500 TL</p></div>
+  </div>
+
+  <section class="bolum kart" aria-labelledby="ay-b">
+    <div class="bolum-bas"><h2 id="ay-b">Bu ay kira</h2></div>
+    <div class="ay-serit">
+      <div><p class="ince">Yazılan kira (tahakkuk)</p><p class="tutar-buyuk">286.500 TL</p></div>
+      <div><p class="ince">Gelen para (tahsilat)</p><p class="tutar-buyuk">241.000 TL</p></div>
+      <div><p class="ince">Kalan alacak</p><p class="tutar-buyuk eksi">45.500 TL</p></div>
+    </div>
+    <div class="bilgi-kutu" style="margin-top:14px"><span data-i="belge" style="display:contents"></span><p>Kira dönem başında müşterinin hesabına yazılır, kasa artmaz. Örnek: 5.000 TL kira yazıldı, müşteri 3.000 TL ödedi. Kasa 3.000 TL artar, 2.000 TL alacak olarak kalır.</p></div>
+  </section>
+
+  <div class="ikili">
+    <div>
+      <section class="bolum" aria-labelledby="cari-b">
+        <div class="bolum-bas"><h2 id="cari-b">Cari hesaplar</h2><a href="#">Ekstre al</a></div>
+        <div data-sekmeler>
+          <div class="sekmeler" role="tablist" aria-label="Cari türü">
+            <button role="tab" id="c1" aria-controls="cp1" aria-selected="true">Müşteriler</button>
+            <button role="tab" id="c2" aria-controls="cp2" aria-selected="false" tabindex="-1">Tedarikçiler</button>
+          </div>
+          <div role="tabpanel" id="cp1" aria-labelledby="c1">
+            <ul class="satirlar">
+              <li class="satir"><div><b>Burak Demir</b><p class="ince">34 EGM 114, 9 gün gecikti</p></div><span class="tutar eksi">5.000 TL</span></li>
+              <li class="satir"><div><b>Serkan Aydın</b><p class="ince">34 EGM 109, 4 gün gecikti</p></div><span class="tutar eksi">7.500 TL</span></li>
+              <li class="satir"><div><b>Yıldız Kurye Ltd. Şti.</b><p class="ince">3 motor, ödeme günü 05.12</p></div><span class="tutar">0 TL</span></li>
+              <li class="satir"><div><b>Ataşehir Market Zinciri</b><p class="ince">Doblo, ödeme günü 15.12</p></div><span class="tutar">0 TL</span></li>
+              <li class="satir"><div><b>Emre Şahin</b><p class="ince">Forza, ödeme günü 05.12</p></div><span class="tutar">0 TL</span></li>
+            </ul>
+          </div>
+          <div role="tabpanel" id="cp2" aria-labelledby="c2" hidden>
+            <ul class="satirlar">
+              <li class="satir"><div><b>Anadolu Moto Yedek Parça</b><p class="ince">Ümraniye, vade 30 gün</p></div><span class="tutar">18.640 TL borç</span></li>
+              <li class="satir"><div><b>Kartal Lastik</b><p class="ince">Vade 15 gün</p></div><span class="tutar">4.350 TL borç</span></li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <section class="bolum" aria-labelledby="har-b">
+        <div class="bolum-bas"><h2 id="har-b">Son hareketler</h2></div>
+        <ul class="satirlar">
+          <li class="satir"><div><b>Tahsilat, Emre Şahin</b><p class="ince">03.12.2026, Garanti BBVA, havale</p></div><span class="tutar arti-renk">+12.000 TL</span></li>
+          <li class="satir"><div><b>Gider, ofis kirası</b><p class="ince">02.12.2026, Garanti BBVA</p></div><span class="tutar">−25.000 TL</span></li>
+          <li class="satir satir-iptal"><div><b>Tahsilat, Murat Kaya</b><p class="ince">01.12.2026, nakit kasa. İptal edildi.</p></div><span class="tutar ustu-cizili">+7.500 TL</span></li>
+          <li class="satir satir-kum"><div><b>Ters kayıt</b><p class="ince">01.12.2026. Neden: yanlış müşteriye girildi, Zeynep Hanım</p></div><span class="tutar">−7.500 TL</span></li>
+          <li class="satir"><div><b>Tahsilat, Hasan Yılmaz</b><p class="ince">01.12.2026, nakit kasa</p></div><span class="tutar arti-renk">+7.500 TL</span></li>
+          <li class="satir"><div><b>Virman, kasadan bankaya</b><p class="ince">30.11.2026</p></div><span class="tutar">20.000 TL</span></li>
+        </ul>
+      </section>
+    </div>
+
+    <div>
+      <section class="bolum kart" id="tahsilat" aria-labelledby="tah-b">
+        <h2 id="tah-b">Tahsilat gir</h2>
+        <div class="alan" style="margin-top:14px"><label for="t-kim">Kimden</label><select id="t-kim" class="girdi"><option>Serkan Aydın, borç 7.500 TL</option><option>Burak Demir, borç 5.000 TL</option></select></div>
+        <div class="yan-yana">
+          <div class="alan"><label for="t-tutar">Tutar</label><input id="t-tutar" class="girdi" value="7.500 TL"></div>
+          <div class="alan"><label for="t-yer">Nereye</label><select id="t-yer" class="girdi"><option>Nakit kasa</option><option>Garanti BBVA</option></select></div>
+        </div>
+        <button type="button" class="dugme dugme-tam"><span data-i="onay"></span>Tahsilatı kaydet</button>
+      </section>
+
+      <section class="bolum kart kart-kum" id="virman" aria-labelledby="vir-b">
+        <h2 id="vir-b">Virman</h2>
+        <div class="yan-yana" style="margin-top:14px">
+          <div class="alan"><label for="v-den">Nereden</label><select id="v-den" class="girdi"><option>Nakit kasa</option><option>Garanti BBVA</option></select></div>
+          <div class="alan"><label for="v-ye">Nereye</label><select id="v-ye" class="girdi"><option>Garanti BBVA</option><option>Nakit kasa</option></select></div>
+        </div>
+        <div class="alan"><label for="v-tutar">Tutar</label><input id="v-tutar" class="girdi" value="15.000 TL"></div>
+        <button type="button" class="dugme dugme-acik dugme-tam"><span data-i="virman"></span>Virmanı kaydet</button>
+      </section>
+
+      <section class="bolum kart" aria-labelledby="gg-b">
+        <h2 id="gg-b">Gelir ve gider, Aralık</h2>
+        <div class="ay-serit ay-serit-2" style="margin-top:12px">
+          <div><p class="ince">Gelir (tahsilat)</p><p class="tutar-buyuk arti-renk">241.000 TL</p></div>
+          <div><p class="ince">Gider</p><p class="tutar-buyuk">96.800 TL</p></div>
+        </div>
+        <ul class="gider-liste">
+          <li><span>Bakım ve parça</span><b>31.200 TL</b><i style="width:100%"></i></li>
+          <li><span>Ofis kirası</span><b>25.000 TL</b><i style="width:80%"></i></li>
+          <li><span>Sigorta</span><b>18.400 TL</b><i style="width:59%"></i></li>
+          <li><span>Personel</span><b>17.500 TL</b><i style="width:56%"></i></li>
+          <li><span>Akaryakıt</span><b>4.700 TL</b><i style="width:15%"></i></li>
+        </ul>
+      </section>
+    </div>
+  </div>
+
+  <section class="bolum" aria-labelledby="kar-b">
+    <div class="bolum-bas"><h2 id="kar-b">Araç başına kârlılık</h2><span class="ince">Alındığından bugüne</span></div>
+    <table class="tablo">
+      <thead><tr><th>Araç</th><th class="sayi">Kira geliri</th><th class="sayi">Bakım</th><th class="sayi">Sigorta, kasko</th><th class="sayi">Getiri</th></tr></thead>
+      <tbody>
+        <tr><td data-b="Araç"><a class="plaka" href="arac.html"><span>34 EGM 101</span></a> PCX</td><td data-b="Kira geliri" class="sayi">63.000 TL</td><td data-b="Bakım" class="sayi">6.850 TL</td><td data-b="Sigorta, kasko" class="sayi">7.900 TL</td><td data-b="Getiri" class="sayi"><b>48.250 TL</b></td></tr>
+        <tr><td data-b="Araç"><span class="plaka"><span>34 EGM 107</span></span> Forza</td><td data-b="Kira geliri" class="sayi">96.000 TL</td><td data-b="Bakım" class="sayi">5.200 TL</td><td data-b="Sigorta, kasko" class="sayi">11.400 TL</td><td data-b="Getiri" class="sayi"><b>79.400 TL</b></td></tr>
+        <tr><td data-b="Araç"><span class="plaka"><span>34 AEG 512</span></span> Doblo</td><td data-b="Kira geliri" class="sayi">168.000 TL</td><td data-b="Bakım" class="sayi">12.300 TL</td><td data-b="Sigorta, kasko" class="sayi">21.600 TL</td><td data-b="Getiri" class="sayi"><b>134.100 TL</b></td></tr>
+        <tr><td data-b="Araç"><span class="plaka"><span>34 EGM 108</span></span> Dio</td><td data-b="Kira geliri" class="sayi">52.000 TL</td><td data-b="Bakım" class="sayi">14.600 TL</td><td data-b="Sigorta, kasko" class="sayi">6.200 TL</td><td data-b="Getiri" class="sayi"><b>31.200 TL</b></td></tr>
+        <tr><td data-b="Araç"><span class="plaka"><span>34 EGM 110</span></span> Satıldı</td><td data-b="Kira geliri" class="sayi">84.000 TL</td><td data-b="Bakım" class="sayi">9.400 TL</td><td data-b="Sigorta, kasko" class="sayi">8.100 TL</td><td data-b="Getiri" class="sayi"><b>59.500 TL</b></td></tr>
+      </tbody>
+    </table>
+    <p class="ince" style="margin-top:8px">34 EGM 110: alış 68.000 TL, satış 61.000 TL. Satış farkı −7.000 TL düşülünce net getiri 52.500 TL.</p>
+  </section>
+  </div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

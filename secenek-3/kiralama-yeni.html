@@ -1,0 +1,205 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B6E6E">
+<title>Yeni kiralama | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-sayfa="yeni">
+<main>
+  <div class="sayfa-bas">
+    <div><h1>Yeni kiralama</h1><p>Dört adımda sözleşme hazır. Müşteri imzayı tablette atar.</p></div>
+  </div>
+
+  <ol class="adim-cubuk" aria-label="Kiralama adımları">
+    <li aria-current="step"><button type="button">Müşteri</button></li>
+    <li><button type="button">Araç ve fiyat</button></li>
+    <li><button type="button">Teslim fotoğrafı</button></li>
+    <li><button type="button">Ödeme ve imza</button></li>
+  </ol>
+
+  <div data-akis>
+
+    <!-- 1. Müşteri -->
+    <section class="adim" aria-labelledby="a1">
+      <h2 id="a1">Kime kiralıyoruz?</h2>
+      <p class="adim-alt">Kayıtlı müşteriyi seçin ya da telefonla yeni müşteri açın.</p>
+      <div class="adim-govde ikili ikili-esit">
+        <div>
+          <div class="alan girdi-ikon">
+            <label for="m-ara" class="gorunmez">Müşteri ara</label>
+            <span data-i="ara" style="display:contents"></span>
+            <input id="m-ara" class="girdi" type="search" placeholder="Ad, telefon ya da firma" value="Mehmet">
+          </div>
+          <div class="musteri-sec" role="radiogroup" aria-label="Müşteri">
+            <label><input type="radio" name="musteri" checked><span><b>Mehmet Çelik</b><br><span class="ince">Bireysel, <span class="nw">0532 418 27 90</span></span></span><span class="etiket etiket-tur">Belgeler tam</span></label>
+            <label><input type="radio" name="musteri"><span><b>Mehmet Ali Yurt</b><br><span class="ince">Bireysel, <span class="nw">0544 210 63 15</span></span></span><span class="etiket etiket-uyari">Sabıka eksik</span></label>
+            <label><input type="radio" name="musteri"><span><b>Yıldız Kurye Ltd. Şti.</b><br><span class="ince">Kurumsal, yetkili Mehmet Yıldız</span></span><span class="etiket etiket-tur">Belgeler tam</span></label>
+          </div>
+          <a class="dugme dugme-cizgi dugme-tam" href="#" style="margin-top:12px"><span data-i="kisi"></span>Yeni müşteri ekle</a>
+        </div>
+        <div>
+          <div class="kart kart-kum">
+            <h3>Mehmet Çelik</h3>
+            <p class="ince">Kurye, Ataşehir. Yakını: Ayşe Çelik, <span class="nw">0535 902 11 48</span></p>
+            <div class="belgeler">
+              <div class="belge"><span>Ehliyet (A2)</span><span class="etiket etiket-tur">Yüklendi</span></div>
+              <div class="belge"><span>Sabıka kaydı</span><span class="etiket etiket-tur">28.11.2026</span></div>
+              <div class="belge"><span>İkametgâh belgesi</span><span class="etiket etiket-tur">28.11.2026</span></div>
+            </div>
+            <p class="ince" style="margin-top:12px">Not: Daha önce 2 kez kiraladı, ödemeleri zamanında.</p>
+          </div>
+        </div>
+      </div>
+      <div class="adim-son"><span></span><button type="button" class="dugme" data-ileri>Araç seç</button></div>
+    </section>
+
+    <!-- 2. Araç ve fiyat -->
+    <section class="adim" aria-labelledby="a2">
+      <h2 id="a2">Hangi motor, ne kadara?</h2>
+      <p class="adim-alt">Bir sözleşmeye en fazla 3 araç eklenir. Her aracın fiyatı ayrı yazılır.</p>
+      <div class="adim-govde ikili ikili-esit">
+        <div>
+          <div class="secili-arac">
+            <img src="../assets/img/pcx-beyaz.jpg" alt="Beyaz Honda PCX 125" width="96" height="64">
+            <div>
+              <div class="ust-satir"><span class="plaka"><span>34 EGM 116</span></span><span class="durum d-musait">Müsait</span></div>
+              <p style="font-weight:700;margin-top:6px">Honda PCX 125, 2024, beyaz</p>
+              <p class="ince">14.210 km</p>
+            </div>
+          </div>
+          <div class="kart" style="margin-top:10px">
+            <div class="alan"><span class="lbl">Dönem</span>
+              <div class="secenekler" data-secim role="group" aria-label="Dönem">
+                <button type="button" aria-pressed="false">Günlük</button><button type="button" aria-pressed="false">Haftalık</button><button type="button" aria-pressed="true">Aylık</button>
+              </div>
+            </div>
+            <div class="yan-yana">
+              <div class="alan para"><label for="fiyat">Aylık kira</label><input id="fiyat" class="girdi" value="7.500 TL" inputmode="numeric"></div>
+              <div class="alan"><label for="basla">Başlangıç</label><input id="basla" class="girdi" value="03.12.2026"></div>
+            </div>
+            <div class="alan"><span class="lbl">Km sınırı</span>
+              <div class="secenekler" data-secim role="group" aria-label="Km sınırı">
+                <button type="button" aria-pressed="true">3.000 km / ay</button><button type="button" aria-pressed="false">Sınırsız</button>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div>
+          <h3 style="margin-bottom:10px">Araç ekle (2 yer kaldı)</h3>
+          <ul class="satirlar">
+            <li class="satir"><div><div class="ust-satir"><span class="plaka"><span>34 EGM 104</span></span><span class="durum d-musait">Müsait</span></div><p class="ince" style="margin-top:4px">Yamaha NMAX 155, 12.300 km</p></div><button type="button" class="dugme dugme-acik dugme-kucuk">Ekle</button></li>
+            <li class="satir"><div><div class="ust-satir"><span class="plaka"><span>34 EGM 106</span></span><span class="durum d-rezerve">Rezerve</span></div><p class="ince" style="margin-top:4px">Honda Activa 125, 9.870 km</p></div><button type="button" class="dugme dugme-kum dugme-kucuk">Ekle</button>
+              <div class="alt uyari-kutu"><span data-i="uyari" style="display:contents"></span><p>Tarih çakışıyor: bu motor 05.12.2026'da Yıldız Kurye Ltd.'ye teslim edilecek.</p></div></li>
+          </ul>
+        </div>
+      </div>
+      <div class="adim-son"><button type="button" class="dugme dugme-kum" data-geri>Geri</button><button type="button" class="dugme" data-ileri>Teslim fotoğrafları</button></div>
+    </section>
+
+    <!-- 3. Teslim fotoğrafı -->
+    <section class="adim" aria-labelledby="a3">
+      <h2 id="a3">Motorun dört tarafını çekin</h2>
+      <p class="adim-alt">Silüette bir tarafa dokunun, kamera açılır. İade günü aynı açılar yan yana gelir.</p>
+      <div class="adim-govde rehber" data-rehber>
+        <div class="rehber-sahne">
+          <p class="rehber-durum"><b data-sayac>2</b> / 4 çekildi</p>
+          <svg class="siluet" viewBox="0 0 100 160" aria-hidden="true">
+            <g fill="#07504F" stroke="#FBF7F0" stroke-width="2.4" stroke-linejoin="round" stroke-linecap="round">
+              <rect x="42" y="6" width="16" height="28" rx="7"/>
+              <path d="M14 34 L86 34" />
+              <circle cx="12" cy="34" r="4"/><circle cx="88" cy="34" r="4"/>
+              <path d="M34 30 Q50 22 66 30 L70 56 Q50 62 30 56 Z"/>
+              <path d="M30 58 Q50 64 70 58 L68 96 Q50 100 32 96 Z"/>
+              <path d="M36 96 Q50 90 64 96 L62 132 Q50 140 38 132 Z"/>
+              <rect x="43" y="124" width="14" height="30" rx="6"/>
+            </g>
+            <path d="M40 104 Q50 100 60 104" stroke="#F2654A" stroke-width="2.4" fill="none" stroke-linecap="round"/>
+          </svg>
+          <button type="button" class="rehber-pin pin-on cekildi" data-foto="on" aria-pressed="true"><span class="pin-daire" data-i="kamera"></span>Ön</button>
+          <button type="button" class="rehber-pin pin-arka" data-foto="arka" aria-pressed="false"><span class="pin-daire" data-i="kamera"></span>Arka</button>
+          <button type="button" class="rehber-pin pin-sol cekildi" data-foto="sol" aria-pressed="true"><span class="pin-daire" data-i="kamera"></span>Sol</button>
+          <button type="button" class="rehber-pin pin-sag" data-foto="sag" aria-pressed="false"><span class="pin-daire" data-i="kamera"></span>Sağ</button>
+        </div>
+        <div>
+          <div class="ust-satir" style="margin-bottom:12px"><span class="plaka"><span>34 EGM 116</span></span><span class="ince">Araç 1 / 1</span></div>
+          <div class="foto-izgara">
+            <div class="foto-kutu cekildi" data-foto-kutu="on"><img src="../assets/img/teslim-on.jpg" alt="Teslimde ön taraf" width="300" height="200"><span class="bos-yazi">Ön çekilmedi</span><span class="ad">Ön</span></div>
+            <div class="foto-kutu" data-foto-kutu="arka"><img src="../assets/img/teslim-arka.jpg" alt="Teslimde arka taraf" width="300" height="200"><span class="bos-yazi"><span data-i="kamera" style="display:contents"></span>Arka çekilmedi</span><span class="ad">Arka</span></div>
+            <div class="foto-kutu cekildi" data-foto-kutu="sol"><img src="../assets/img/teslim-sol.jpg" alt="Teslimde sol taraf" width="300" height="200"><span class="bos-yazi">Sol çekilmedi</span><span class="ad">Sol</span></div>
+            <div class="foto-kutu" data-foto-kutu="sag"><img src="../assets/img/teslim-sag.jpg" alt="Teslimde sağ taraf" width="300" height="200"><span class="bos-yazi"><span data-i="kamera" style="display:contents"></span>Sağ çekilmedi</span><span class="ad">Sağ</span></div>
+          </div>
+          <div class="alan" style="margin-top:16px"><label for="teslim-km">Teslim km'si</label><input id="teslim-km" class="girdi" value="14.210" inputmode="numeric"></div>
+          <div class="alan"><label for="teslim-not">Teslimde görülen iz (varsa)</label><input id="teslim-not" class="girdi" placeholder="Örnek: sol aynada küçük çizik"></div>
+        </div>
+      </div>
+      <div class="adim-son"><button type="button" class="dugme dugme-kum" data-geri>Geri</button><button type="button" class="dugme" data-ileri>Ödeme ve imza</button></div>
+    </section>
+
+    <!-- 4. Ödeme ve imza -->
+    <section class="adim" aria-labelledby="a4">
+      <h2 id="a4">Depozito, ödeme ve imza</h2>
+      <p class="adim-alt">Tableti müşteriye çevirin, sözleşmeyi okuyup imzalasın.</p>
+      <div class="adim-govde ikili ikili-esit">
+        <div class="para">
+          <div class="kart">
+            <div class="yan-yana">
+              <div class="alan"><label for="depo">Depozito</label><input id="depo" class="girdi" value="2.000 TL"></div>
+              <div class="alan"><label for="gun">Ödeme günü</label><input id="gun" class="girdi" value="Her ayın 3'ü"></div>
+            </div>
+            <div class="alan"><span class="lbl">Ödeme şekli</span>
+              <div class="secenekler" data-secim role="group" aria-label="Ödeme şekli">
+                <button type="button" aria-pressed="true">Nakit</button><button type="button" aria-pressed="false">Kart</button><button type="button" aria-pressed="false">Havale</button>
+              </div>
+            </div>
+            <div class="bilgi-kutu"><span data-i="kasa" style="display:contents"></span><p>Bugün alınacak: <b>9.500 TL</b> (ilk ay kirası 7.500 TL, depozito 2.000 TL). Depozito gelir sayılmaz, emanette durur.</p></div>
+          </div>
+        </div>
+        <div>
+          <div class="sozlesme">
+            <h3>Sözleşme EGM-2026-0148</h3>
+            <dl>
+              <dt>Kiracı</dt><dd>Mehmet Çelik</dd>
+              <dt>Araç</dt><dd>34 EGM 116, Honda PCX 125</dd>
+              <dt>Dönem</dt><dd>03.12.2026 – 02.01.2027</dd>
+              <dt class="para">Aylık kira</dt><dd class="para">7.500 TL</dd>
+              <dt class="para">Depozito</dt><dd class="para">2.000 TL</dd>
+              <dt>Km sınırı</dt><dd>3.000 km / ay</dd>
+              <dt>Teslim km</dt><dd>14.210</dd>
+            </dl>
+          </div>
+          <div class="imza-alan">
+            <canvas id="imza" aria-label="İmza alanı, parmak ya da kalemle imzalayın"></canvas>
+            <div class="imza-cizgi"></div>
+            <p class="imza-ipucu"><span data-i="kalem"></span> Mehmet Çelik, buraya imzalayın</p>
+          </div>
+          <button type="button" class="dugme dugme-kum dugme-kucuk" data-imza-sil style="margin-top:10px">İmzayı sil</button>
+        </div>
+      </div>
+      <div class="adim-son"><button type="button" class="dugme dugme-kum" data-geri>Geri</button><button type="button" class="dugme dugme-mercan" data-ileri><span data-i="kalem"></span>İmzayı onayla</button></div>
+    </section>
+
+    <!-- Onay -->
+    <section class="adim onay-ekran" aria-labelledby="a5">
+      <div class="onay-isaret" data-i="onay"></div>
+      <h2 id="a5">Kiralama kaydedildi</h2>
+      <p class="onay-no">EGM-2026-0148</p>
+      <p class="ince">34 EGM 116 artık Kirada. İlk ay kirası Mehmet Çelik'in carisine yazıldı, sonraki ödeme 03.01.2027.</p>
+      <div class="dugme-sira" style="justify-content:center;margin-top:22px">
+        <a class="dugme" href="#"><span data-i="pdf"></span>Sözleşme PDF'ini aç</a>
+        <a class="dugme dugme-acik" href="#"><span data-i="telefon"></span>WhatsApp'tan müşteriye yolla</a>
+        <a class="dugme dugme-kum" href="index.html">Panele dön</a>
+      </div>
+    </section>
+  </div>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

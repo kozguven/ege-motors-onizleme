@@ -1,0 +1,139 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>İade al | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body data-sayfa="iade">
+<a class="sr" href="#icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="side" id="menu" aria-label="Ana menü">
+  <a class="logo" href="index.html" style="text-decoration:none"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="3" fill="#0A6FB8"/><path d="M5 19c3-1.6 5-1.6 7 0s4 1.6 6 0 4-1.6 7 0" fill="none" stroke="#fff" stroke-width="2"/><path d="M7 13.5h9l3-4h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ege Motors</b><small>Filo ve kiralama</small></span></a>
+  <ul class="nav"><li><a href="index.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Ana panel</span></a></li><li><a href="araclar.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span><span class="say">50</span></a></li><li><a href="kiralamalar.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h9l3 3v11H4z"/><path d="M7 9h6M7 12h6M7 15h3"/></svg><span>Kiralamalar</span><span class="say">31</span></a></li><li><a href="kiralama-yeni.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Yeni kiralama</span></a></li><li><a href="iade.html" aria-current="page"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6L3 10l4 4"/><path d="M3 10h9a5 5 0 010 10"/></svg><span>İade al</span><span class="say">1</span></a></li><li><a href="bakim.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span><span class="say uyari" title="Bakımda ve arızalı">4</span></a></li><li><a href="stok.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l7-3 7 3v8l-7 3-7-3z"/><path d="M3 6l7 3 7-3M10 9v8"/></svg><span>Stok</span><span class="say uyari" title="Minimumun altında">1</span></a></li><li><a href="finans.html" class="finans-l"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v14M7 17c5 0 8-3 8-7M4 9l7-3M4 12l7-3"/></svg><span>Finans</span><span class="say hata yalniz-para" title="Geciken ödeme">2</span><span class="kilit yalniz-bakimci">kapalı</span></a></li><li class="grup"><a href="mobil.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="8" height="16" rx="1.5"/><path d="M9 15h2"/></svg><span>Tablet ve telefon</span></a></li></ul>
+  <div class="kim"><b id="kim-ad">Ali Bey</b><span id="kim-rol">Yönetici</span></div>
+</aside>
+<div class="perde" data-menu-kapat></div>
+<div class="ana">
+<header class="ust">
+  <button class="menu-ac" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+  </button>
+  <span class="marka-k gizle-masa">Ege Motors</span>
+  <form class="ara" role="search" action="araclar.html">
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+    <label class="sr" for="plaka-ara">Plaka, müşteri ya da sözleşme no ara</label>
+    <input id="plaka-ara" name="q" type="search" placeholder="Plaka, müşteri, sözleşme no" autocomplete="off">
+    <kbd title="Kısayol">/</kbd>
+  </form>
+  <span class="bosluk"></span>
+  <span class="saat">03.12.2026 Perşembe 14:32</span>
+  <label class="rol"><span>Görünüm</span>
+    <select id="rol" aria-label="Rol görünümü">
+      <option value="yonetici">Yönetici</option>
+      <option value="muhasebe">Muhasebe</option>
+      <option value="bakimci">Bakımcı</option>
+    </select>
+  </label>
+</header>
+<section class="sayac" aria-label="Filo sayacı">
+  <div class="sayac-ust">
+    <a class="hucre" href="araclar.html#kirada"><span class="deger">36</span><span class="ad"><span class="d d-kira">Kirada</span></span></a>
+    <a class="hucre" href="araclar.html#musait"><span class="deger">6</span><span class="ad"><span class="d d-musait">Müsait</span></span></a>
+    <a class="hucre" href="araclar.html#rezerve"><span class="deger">2</span><span class="ad"><span class="d d-rez">Rezerve</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">3</span><span class="ad"><span class="d d-bakim">Bakımda</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">1</span><span class="ad"><span class="d d-ariza">Arızalı</span></span></a>
+    <a class="hucre" href="kiralamalar.html"><span class="deger">1 / 1</span><span class="ad">Bugün teslim / iade</span></a>
+    <div class="hucre"><span class="deger">%75</span><span class="ad">Doluluk <small>(36 / 48)</small></span></div>
+    <a class="hucre sag yalniz-para" href="finans.html"><span class="deger hata-y">2</span><span class="ad">Geciken ödeme</span></a>
+    <a class="hucre para-h yalniz-para" href="finans.html"><span class="deger num">45.500 TL</span><span class="ad">Aralık açık alacak</span></a>
+  </div>
+  <div class="filo-serit" role="img" aria-label="Hizmetteki 48 araç: 36 kirada, 6 müsait, 2 rezerve, 3 bakımda, 1 arızalı"><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="z"></i><i class="z"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="a"></i><span>Her kare bir araç, son güncelleme 14:32</span></div>
+</section>
+<main class="icerik" id="icerik">
+<div class="baslik">
+  <h1>İade al: <span class="plaka">34 EGM 101</span><span class="alt">Murat Kaya, sözleşme EGM-2026-0091, 01.04.2026 teslim. Bugün 11:05 ofiste.</span></h1>
+  <div class="eylemler"><a class="btn" href="kiralamalar.html">Vazgeç</a></div>
+</div>
+
+<div class="masa genis">
+  <section class="panel">
+    <div class="panel-b"><h2>Teslim ve iade fotoğrafları</h2><span class="say">1 fark</span></div>
+    <div class="panel-g">
+      <div class="kars">
+        <span class="bas"></span><span class="bas">Teslim, 01.04.2026</span><span class="bas">İade, bugün</span>
+        <span class="yon">Sağ</span>
+        <figure><img src="../assets/img/teslim-sag.jpg" alt="Teslimde sağ taraf, çiziksiz"></figure>
+        <figure class="fark"><img src="../assets/img/iade-sag-cizik.jpg" alt="İadede sağ taraf, yan kapakta çizik"><span class="halka" aria-hidden="true"></span><figcaption>Yan kapakta çizik</figcaption></figure>
+        <span class="yon">Ön</span>
+        <figure><img src="../assets/img/teslim-on.jpg" alt="Teslimde ön taraf"></figure>
+        <figure><img src="../assets/img/teslim-on.jpg" alt="İadede ön taraf, fark yok"></figure>
+        <span class="yon">Sol</span>
+        <figure><img src="../assets/img/teslim-sol.jpg" alt="Teslimde sol taraf"></figure>
+        <figure><img src="../assets/img/teslim-sol.jpg" alt="İadede sol taraf, fark yok"></figure>
+        <span class="yon">Arka</span>
+        <figure><img src="../assets/img/teslim-arka.jpg" alt="Teslimde arka taraf"></figure>
+        <figure><img src="../assets/img/teslim-arka.jpg" alt="İadede arka taraf, fark yok"></figure>
+      </div>
+    </div>
+  </section>
+
+  <div>
+    <section class="panel">
+      <div class="panel-b"><h2>Km ve hasar</h2></div>
+      <div class="panel-g">
+        <table class="cetvel">
+          <tr><td>İade km</td><td class="isaret"></td><td class="t">18.420</td></tr>
+          <tr><td>Teslim km</td><td class="isaret">−</td><td class="t">3.950</td></tr>
+          <tr class="toplam"><td>Yapılan yol</td><td class="isaret">=</td><td class="t">14.470 km</td></tr>
+        </table>
+        <p class="ipucu" style="margin:6px 0 12px">Km sınırsız sözleşme, aşım ücreti yok.</p>
+        <div class="alan"><label for="hasar">Hasar notu</label><textarea id="hasar">Sağ yan kapakta yaklaşık 6 cm çizik. Müşteri kabul etti.</textarea></div>
+      </div>
+    </section>
+
+    <section class="panel yalniz-para">
+      <div class="panel-b"><h2>Depozito hesabı</h2></div>
+      <div class="panel-g">
+        <table class="cetvel">
+          <tr><td>Alınan depozito</td><td class="isaret"></td><td class="t">2.000 TL</td></tr>
+          <tr><td>Yan kapak boya kesintisi</td><td class="isaret">−</td><td class="t">1.200 TL</td></tr>
+          <tr class="toplam"><td>İade edilecek</td><td class="isaret">=</td><td class="t">800 TL</td></tr>
+        </table>
+        <div class="uyari-kutu" style="margin-top:12px">15 gün sonra iade: <b class="num">18.12.2026</b>, durum <b>Bekliyor</b>. O gün ana panelde ve muhasebede hatırlatılır.</div>
+        <p class="ipucu" style="margin-top:8px">Kira borcu yok. Aralık kirası 3 günlük kullanıma göre düzeltilir: 750 TL kalır, 6.750 TL ters kayıtla düşülür.</p>
+      </div>
+    </section>
+
+    <section class="panel">
+      <div class="panel-b"><h2>Araç iadeden sonra</h2></div>
+      <div class="panel-g">
+        <div class="secim" data-grup style="width:100%">
+          <button type="button" aria-pressed="false" style="flex:1;justify-content:center">Müsait</button>
+          <button type="button" aria-pressed="true" style="flex:1;justify-content:center">Bakıma gönder</button>
+        </div>
+        <p class="ipucu" style="margin-top:8px">Bakıma gönderilirse Usta Hakan'ın listesine "yan kapak boya" notuyla düşer.</p>
+        <button class="btn ana-b" type="button" style="width:100%;height:44px;margin-top:8px">İadeyi kaydet</button>
+      </div>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer class="alt-bilgi">Tasarım önizlemesi · Webizmo</footer>
+</div>
+</div>
+<nav class="alt-nav" aria-label="Hızlı menü"><a href="index.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Panel</span></a><a href="araclar.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span></a><a href="kiralama-yeni.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Kirala</span></a><a href="bakim.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span></a><button type="button" class="menu-ac2" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg><span>Menü</span></button></nav>
+<div class="ekranlar">
+  <div class="ekranlar-liste" id="ekranlar-liste" hidden><a href="index.html">Ana panel</a><a href="araclar.html">Araç listesi</a><a href="arac.html">Araç kartı (34 EGM 101)</a><a href="kiralama-yeni.html">Yeni kiralama</a><a href="kiralamalar.html">Aktif kiralamalar</a><a href="iade.html" aria-current="page">İade al</a><a href="bakim.html">Bakım</a><a href="stok.html">Stok</a><a href="finans.html">Finans</a><a href="mobil.html">Tablet ve telefon</a><hr><a href="../index.html">Tüm seçeneklere dön</a></div>
+  <button type="button" aria-expanded="false" aria-controls="ekranlar-liste">Ekranlar</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,109 @@
+/* Ege Motors — Seçenek 2: tablet ve telefon ekranları */
+.mb-bas { background: var(--nav); color: #fff; }
+.mb-ic { max-width: 1240px; margin: 0 auto; padding: 22px 20px 24px; }
+.mb-logo { display: inline-flex; align-items: center; gap: 9px; color: #fff; font-weight: 700; font-size: 16px; margin-bottom: 14px; }
+.mb-bas h1 { font-size: 26px; }
+.mb-bas p { color: var(--nav-ink); max-width: 62ch; margin: 6px 0 0; font-size: 15px; }
+
+.mb-galeri { max-width: 1240px; margin: 0 auto; padding: 24px 20px 40px; }
+.mb-sayfa { display: flex; flex-wrap: wrap; gap: 28px 24px; align-items: flex-start; }
+.mb-sayfa + .mb-sayfa { margin-top: 28px; padding-top: 28px; border-top: 1px solid var(--line); }
+.cihaz-f { margin: 0; width: 280px; }
+.cihaz-f.genis { width: 576px; max-width: 100%; }
+.cihaz-f figcaption { margin-top: 10px; font-size: 14px; color: var(--ink-2); line-height: 1.4; }
+
+.tel {
+  width: 280px; height: 580px; border-radius: 34px; background: #0B1320;
+  padding: 10px; display: flex; flex-direction: column;
+}
+.tel .durum-c {
+  display: flex; justify-content: space-between; padding: 4px 22px 4px; color: #fff;
+  font: 500 11px var(--m); background: var(--nav); border-radius: 24px 24px 0 0;
+}
+.tel .ek { flex: 1; background: var(--bg); border-radius: 0 0 24px 24px; overflow: hidden; padding: 0 12px 12px; display: flex; flex-direction: column; gap: 8px; font-size: 13px; }
+.tablet { background: #0B1320; border-radius: 20px; padding: 14px; }
+.tablet .ek { background: var(--bg); border-radius: 6px; padding: 0 14px 14px; display: flex; flex-direction: column; gap: 10px; font-size: 13.5px; min-height: 340px; }
+
+.m-ust {
+  display: flex; align-items: center; justify-content: space-between; gap: 8px;
+  margin: 0 -12px 2px; padding: 9px 12px; background: #fff; border-bottom: 1px solid var(--line); font-size: 14px;
+}
+.tablet .m-ust { margin: 0 -14px 2px; padding: 10px 14px; border-radius: 6px 6px 0 0; }
+.m-menu, .m-geri { width: 18px; height: 12px; display: inline-block; border-top: 2px solid var(--ink); border-bottom: 2px solid var(--ink); position: relative; }
+.m-menu::after { content: ""; position: absolute; left: 0; right: 0; top: 3px; border-top: 2px solid var(--ink); }
+.m-geri { border: 0; width: 10px; height: 10px; border-left: 2px solid var(--ink); border-bottom: 2px solid var(--ink); transform: rotate(45deg); }
+.m-sayac { display: grid; grid-template-columns: repeat(3, 1fr); background: #fff; border: 1px solid var(--line); }
+.m-sayac > div { padding: 6px 8px; border-right: 1px solid var(--line-2); border-bottom: 1px solid var(--line-2); display: flex; flex-direction: column; }
+.m-sayac > div:nth-child(3n) { border-right: 0; }
+.m-sayac > div:nth-child(n+4) { border-bottom: 0; }
+.m-sayac b { font-size: 18px; line-height: 1.1; }
+.m-sayac .d { font-size: 12px; gap: 5px; }
+.m-sayac .d::before { width: 7px; height: 7px; }
+.m-sayac > div > span:not(.d) { font-size: 12px; color: var(--ink-2); }
+.m-serit { display: flex; height: 6px; gap: 2px; }
+.m-serit i { display: block; }
+.m-serit .k { background: var(--kira); } .m-serit .m { background: var(--ok); } .m-serit .z { background: #fff; box-shadow: inset 0 0 0 1.5px var(--blue); }
+.m-serit .b { background: var(--warn); } .m-serit .a { background: var(--err); }
+.m-bolum { font-weight: 600; font-size: 13px; color: var(--ink-2); margin-top: 4px; }
+.m-satir { display: flex; justify-content: space-between; align-items: center; gap: 8px; background: #fff; border: 1px solid var(--line); padding: 7px 10px; line-height: 1.35; }
+.m-k { border: 1px solid var(--blue); color: var(--blue); font-weight: 600; padding: 4px 8px; font-size: 12.5px; white-space: nowrap; }
+.m-et { display: flex; flex-direction: column; gap: 3px; font-size: 12.5px; color: var(--ink-2); font-weight: 500; }
+.m-in { display: flex; align-items: center; height: 38px; padding: 0 10px; background: #fff; border: 1px solid var(--line); color: var(--ink); font-size: 14px; }
+.m-btn { display: flex; align-items: center; justify-content: center; height: 42px; background: var(--blue); color: #fff; font-weight: 600; font-size: 14px; border-radius: 3px; padding: 0 12px; text-align: center; }
+.m-btn.ikinci { background: #fff; color: var(--ink); border: 1px solid var(--line); }
+.m-link { text-align: center; color: var(--blue); font-size: 13px; }
+.m-dip { font-size: 12.5px; color: var(--ink-3); margin: 4px 0 0; line-height: 1.4; }
+.m-alt { margin: 0; color: var(--ink-2); display: flex; gap: 8px; align-items: center; flex-wrap: wrap; }
+.m-sonuc { background: var(--blue-soft); border: 1px solid #B7D3EA; padding: 10px 12px; display: flex; flex-direction: column; gap: 3px; line-height: 1.35; }
+.m-sonuc b { font-size: 15px; }
+.m-foto { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; }
+.m-foto > span { position: relative; border: 1px solid var(--line); background: #fff; }
+.m-foto img { aspect-ratio: 3 / 2; width: 100%; object-fit: cover; }
+.m-foto i { position: absolute; left: 0; bottom: 0; background: var(--ok-ink); color: #fff; font-style: normal; font-size: 12px; padding: 1px 6px; }
+.m-foto .bos { aspect-ratio: 3 / 2; display: grid; place-items: center; border: 1.5px dashed #9AA4B2; color: var(--ink-2); font-size: 12.5px; text-align: center; }
+.m-gizli { font-size: 12px; color: var(--ink-3); padding: 2px 6px; background: #ECEFF3; }
+.m-bild { background: #fff; border: 1px solid var(--line); padding: 8px 10px 8px 12px; display: flex; flex-direction: column; gap: 2px; position: relative; line-height: 1.35; }
+.m-bild::before { content: ""; position: absolute; left: 0; top: 10px; width: 3px; height: 14px; background: var(--line); }
+.m-bild.h::before { background: var(--err); } .m-bild.u::before { background: var(--warn); }
+.m-bild span { color: var(--ink-2); }
+.m-uyari { background: var(--warn-soft); border: 1px solid #F1C48F; padding: 8px 10px; }
+.giris { justify-content: center; padding: 0 22px 22px; gap: 12px; }
+.giris-logo { display: flex; flex-direction: column; align-items: center; gap: 6px; margin-bottom: 10px; }
+.giris-logo b { font-size: 20px; }
+.giris-logo span { color: var(--ink-3); font-size: 13px; }
+
+.tb-iki { display: grid; grid-template-columns: minmax(0, 1fr) minmax(0, 1.2fr); gap: 12px; }
+.tb-iki.esit { grid-template-columns: 1fr 1fr; }
+.tb-soz { background: #fff; border: 1px solid var(--line); padding: 10px 12px; display: flex; flex-direction: column; gap: 5px; line-height: 1.35; }
+.tb-imza { background: #fff; border: 1px solid var(--line); padding: 8px; display: flex; flex-direction: column; gap: 4px; justify-content: space-between; }
+.tb-imza svg { width: 100%; height: auto; }
+.tb-alt { display: flex; gap: 10px; justify-content: flex-end; }
+.tb-alt .m-btn { min-width: 140px; }
+.tb-foto { position: relative; border: 1px solid var(--line); background: #fff; }
+.tb-foto.fark { border: 2px solid var(--err); }
+.tb-foto img { aspect-ratio: 3 / 2; width: 100%; object-fit: cover; }
+.tb-foto span { display: block; padding: 5px 8px; font-size: 12.5px; }
+.tb-foto.fark span { background: var(--err); color: #fff; font-weight: 600; }
+.tb-foto .halka { position: absolute; left: 19%; top: 36%; width: 26%; height: 25%; border: 3px solid var(--err); border-radius: 50%; }
+.tb-ozet { display: flex; gap: 8px 18px; flex-wrap: wrap; background: #fff; border: 1px solid var(--line); padding: 8px 12px; }
+
+@media (max-width: 640px) {
+  .mb-galeri { padding: 18px 16px 70px; }
+  .mb-sayfa { justify-content: center; }
+  .cihaz-f.genis { width: 100%; }
+  .tb-iki, .tb-iki.esit { grid-template-columns: minmax(0, 1fr); }
+  .tablet { padding: 8px; }
+  .tb-alt .m-btn { min-width: 0; flex: 1; }
+}
+
+@media print {
+  @page { size: A4 landscape; margin: 10mm; }
+  body { background: #fff; }
+  .mb-bas, .ekranlar, .alt-bilgi { display: none; }
+  .mb-galeri { padding: 0; max-width: none; }
+  .mb-sayfa { flex-wrap: nowrap; gap: 6mm; break-after: page; justify-content: flex-start; border: 0 !important; margin: 0 !important; padding: 0 !important; }
+  .mb-sayfa:last-child { break-after: auto; }
+  .cihaz-f { zoom: .72; break-inside: avoid; }
+  .cihaz-f.genis { zoom: .72; }
+  * { -webkit-print-color-adjust: exact; print-color-adjust: exact; }
+}

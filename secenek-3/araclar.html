@@ -1,0 +1,170 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<meta name="robots" content="noindex">
+<meta name="theme-color" content="#0B6E6E">
+<title>Araçlar | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,600;12..96,700;12..96,800&family=Figtree:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body data-sayfa="araclar">
+<main>
+
+  <div class="sayfa-bas">
+    <div><h1>Araçlar</h1><p>48 motosiklet, 2 Fiat Doblo. Burada 12 örnek araç var.</p></div>
+    <a class="dugme" href="#"><span data-i="arti"></span>Araç ekle</a>
+  </div>
+
+  <div class="alan girdi-ikon" style="max-width:520px">
+    <label for="plaka-ara" class="gorunmez">Plaka ya da model ara</label>
+    <span data-i="ara" style="display:contents"></span>
+    <input id="plaka-ara" class="girdi" type="search" placeholder="Plaka, model ya da kiracı yazın" autocomplete="off">
+  </div>
+
+  <div class="secenekler" style="margin-bottom:12px" role="group" aria-label="Araç türü">
+    <button type="button" data-tur-sec="motor" aria-pressed="true"><span data-i="moto"></span>Motosiklet</button>
+    <button type="button" data-tur-sec="ticari" aria-pressed="false"><span data-i="doblo"></span>Ticari araç</button>
+  </div>
+
+  <div class="serit filtre-serit" data-filtre role="group" aria-label="Duruma göre süz">
+    <button type="button" class="cip" data-f="tumu" aria-pressed="true">Tümü <span class="say">48</span></button>
+    <button type="button" class="cip durum" data-f="kirada" aria-pressed="false">Kirada <span class="say">36</span></button>
+    <button type="button" class="cip durum d-musait" data-f="musait" aria-pressed="false">Müsait <span class="say">6</span></button>
+    <button type="button" class="cip durum d-rezerve" data-f="rezerve" aria-pressed="false">Rezerve <span class="say">2</span></button>
+    <button type="button" class="cip durum d-bakimda" data-f="bakimda" aria-pressed="false">Bakımda <span class="say">3</span></button>
+    <button type="button" class="cip durum d-arizali" data-f="arizali" aria-pressed="false">Arızalı <span class="say">1</span></button>
+    <button type="button" class="cip durum d-satildi" data-f="satildi" aria-pressed="false">Satıldı <span class="say">2</span></button>
+  </div>
+
+  <div class="arac-izgara" style="margin-top:12px">
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="motor" data-ara="34 EGM 101 Honda PCX 125 Murat Kaya">
+      <img class="foto" src="../assets/img/pcx-beyaz.jpg" alt="Honda PCX 125, 2024, beyaz" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 101</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Honda PCX 125 <span class="ince">2024, beyaz</span></p>
+        <p class="ince">Murat Kaya</p>
+        <div class="bilgi-sira"><span>Km <b>18.420</b></span><span>Sonraki bakım <b>21.000 km</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="motor" data-ara="34 EGM 102 Honda PCX 125 Yıldız Kurye Ltd.">
+      <img class="foto" src="../assets/img/pcx-siyah.jpg" alt="Honda PCX 125, 2024, siyah" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 102</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Honda PCX 125 <span class="ince">2024, siyah</span></p>
+        <p class="ince">Yıldız Kurye Ltd.</p>
+        <div class="bilgi-sira"><span>Km <b>21.050</b></span><span>Sonraki bakım <b>21.000 km, geçti</b></span></div>
+        <span class="etiket etiket-uyari"><span data-i="belge"></span>Bakım günü geldi</span>
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="motor" data-ara="34 EGM 103 Honda PCX 125 Yıldız Kurye Ltd.">
+      <img class="foto" src="../assets/img/pcx-siyah.jpg" alt="Honda PCX 125, 2023, gri" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 103</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Honda PCX 125 <span class="ince">2023, gri</span></p>
+        <p class="ince">Yıldız Kurye Ltd.</p>
+        <div class="bilgi-sira"><span>Km <b>34.880</b></span><span>Sonraki bakım <b>36.000 km</b></span></div>
+        <span class="etiket etiket-uyari"><span data-i="belge"></span>Trafik sigortası 7 gün</span>
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="musait" data-tur="motor" data-ara="34 EGM 104 Yamaha NMAX 155 ">
+      <img class="foto" src="../assets/img/nmax-mavi.jpg" alt="Yamaha NMAX 155, 2024, mavi" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 104</span></span><span class="durum d-musait">Müsait</span></div>
+        <p class="model">Yamaha NMAX 155 <span class="ince">2024, mavi</span></p>
+        <p class="ince">Kiralamaya hazır</p>
+        <div class="bilgi-sira"><span>Km <b>12.300</b></span><span>Sonraki bakım <b>15.000 km</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="bakimda" data-tur="motor" data-ara="34 EGM 105 Honda Dio 110 ">
+      <img class="foto" src="../assets/img/dio-kirmizi.jpg" alt="Honda Dio 110, 2023, kırmızı" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 105</span></span><span class="durum d-bakimda">Bakımda</span></div>
+        <p class="model">Honda Dio 110 <span class="ince">2023, kırmızı</span></p>
+        
+        <div class="bilgi-sira"><span>Km <b>27.640</b></span><span><b>Arka lastik ve balata</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="rezerve" data-tur="motor" data-ara="34 EGM 106 Honda Activa 125 05.12 teslim, Yıldız Kurye Ltd.">
+      <img class="foto" src="../assets/img/activa-beyaz.jpg" alt="Honda Activa 125, 2024, beyaz" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 106</span></span><span class="durum d-rezerve">Rezerve</span></div>
+        <p class="model">Honda Activa 125 <span class="ince">2024, beyaz</span></p>
+        <p class="ince">05.12 teslim, Yıldız Kurye Ltd.</p>
+        <div class="bilgi-sira"><span>Km <b>9.870</b></span><span>Sonraki bakım <b>12.000 km</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="motor" data-ara="34 EGM 107 Honda Forza 250 Emre Şahin">
+      <img class="foto" src="../assets/img/forza-gri.jpg" alt="Honda Forza 250, 2023, gri" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 107</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Honda Forza 250 <span class="ince">2023, gri</span></p>
+        <p class="ince">Emre Şahin</p>
+        <div class="bilgi-sira"><span>Km <b>15.200</b></span><span>Sonraki bakım <b>18.000 km</b></span></div>
+        <span class="etiket etiket-uyari"><span data-i="belge"></span>Kasko 30 gün</span>
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="arizali" data-tur="motor" data-ara="34 EGM 108 Honda Dio 110 ">
+      <img class="foto" src="../assets/img/dio-kirmizi.jpg" alt="Honda Dio 110, 2022, siyah" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 108</span></span><span class="durum d-arizali">Arızalı</span></div>
+        <p class="model">Honda Dio 110 <span class="ince">2022, siyah</span></p>
+        
+        <div class="bilgi-sira"><span>Km <b>41.300</b></span><span><b>Şanzıman kayışı bekleniyor</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="motor" data-ara="34 EGM 109 Yamaha NMAX 155 Serkan Aydın, ödeme 4 gün gecikti">
+      <img class="foto" src="../assets/img/nmax-mavi.jpg" alt="Yamaha NMAX 155, 2023, siyah" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 109</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Yamaha NMAX 155 <span class="ince">2023, siyah</span></p>
+        <p class="ince">Serkan Aydın, ödeme 4 gün gecikti</p>
+        <div class="bilgi-sira"><span>Km <b>28.900</b></span><span>Sonraki bakım <b>30.000 km</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="satildi" data-tur="motor" data-ara="34 EGM 110 Honda Activa 125 Satış 61.000 TL, alış 68.000 TL">
+      <img class="foto" src="../assets/img/activa-beyaz.jpg" alt="Honda Activa 125, 2022, mavi" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 EGM 110</span></span><span class="durum d-satildi">Satıldı</span></div>
+        <p class="model">Honda Activa 125 <span class="ince">2022, mavi</span></p>
+        <p class="ince para">Satış 61.000 TL, alış 68.000 TL, kira getirisi 84.000 TL</p>
+        <div class="bilgi-sira"><span>Km <b>38.100</b></span></div>
+        
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="kirada" data-tur="ticari" data-ara="34 AEG 512 Fiat Doblo Cargo Ataşehir Market Zinciri">
+      <img class="foto" src="../assets/img/doblo-beyaz.jpg" alt="Fiat Doblo Cargo, 2022, beyaz" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 AEG 512</span></span><span class="durum">Kirada</span></div>
+        <p class="model">Fiat Doblo Cargo <span class="ince">2022, beyaz</span></p>
+        <p class="ince">Ataşehir Market Zinciri</p>
+        <div class="bilgi-sira"><span>Km <b>96.400</b></span><span>Sonraki bakım <b>100.000 km</b></span></div>
+        <span class="etiket etiket-uyari"><span data-i="belge"></span>Muayene 15 gün</span>
+      </div>
+    </a>
+    <a class="arac-kart" href="arac.html" data-durum="musait" data-tur="ticari" data-ara="34 AEG 513 Fiat Doblo Combi ">
+      <img class="foto" src="../assets/img/doblo-beyaz.jpg" alt="Fiat Doblo Combi, 2021, beyaz" loading="lazy" width="600" height="400">
+      <div class="govde">
+        <div class="ust-satir" style="justify-content:space-between"><span class="plaka"><span>34 AEG 513</span></span><span class="durum d-musait">Müsait</span></div>
+        <p class="model">Fiat Doblo Combi <span class="ince">2021, beyaz</span></p>
+        <p class="ince">Kiralamaya hazır</p>
+        <div class="bilgi-sira"><span>Km <b>121.700</b></span><span>Sonraki bakım <b>130.000 km</b></span></div>
+        
+      </div>
+    </a>
+  </div>
+  <p id="bos-sonuc" class="kart kart-kum" hidden>Bu aramaya uyan araç yok. Plakayı boşluksuz da yazabilirsiniz, örneğin 34EGM101.</p>
+
+</main>
+<script src="app.js"></script>
+</body>
+</html>

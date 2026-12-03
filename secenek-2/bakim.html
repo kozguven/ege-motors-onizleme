@@ -1,0 +1,161 @@
+<!doctype html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex">
+<title>Bakım | Ege Motors</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Mono:wght@400;500;600&family=IBM+Plex+Sans+Condensed:wght@400;500;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+
+</head>
+<body data-sayfa="bakim">
+<a class="sr" href="#icerik">İçeriğe geç</a>
+<div class="app">
+<aside class="side" id="menu" aria-label="Ana menü">
+  <a class="logo" href="index.html" style="text-decoration:none"><svg width="30" height="30" viewBox="0 0 30 30" aria-hidden="true"><rect width="30" height="30" rx="3" fill="#0A6FB8"/><path d="M5 19c3-1.6 5-1.6 7 0s4 1.6 6 0 4-1.6 7 0" fill="none" stroke="#fff" stroke-width="2"/><path d="M7 13.5h9l3-4h4" fill="none" stroke="#fff" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"/></svg><span><b>Ege Motors</b><small>Filo ve kiralama</small></span></a>
+  <ul class="nav"><li><a href="index.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Ana panel</span></a></li><li><a href="araclar.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span><span class="say">50</span></a></li><li><a href="kiralamalar.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M4 3h9l3 3v11H4z"/><path d="M7 9h6M7 12h6M7 15h3"/></svg><span>Kiralamalar</span><span class="say">31</span></a></li><li><a href="kiralama-yeni.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Yeni kiralama</span></a></li><li><a href="iade.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 6L3 10l4 4"/><path d="M3 10h9a5 5 0 010 10"/></svg><span>İade al</span><span class="say">1</span></a></li><li><a href="bakim.html" aria-current="page"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span><span class="say uyari" title="Bakımda ve arızalı">4</span></a></li><li><a href="stok.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 6l7-3 7 3v8l-7 3-7-3z"/><path d="M3 6l7 3 7-3M10 9v8"/></svg><span>Stok</span><span class="say uyari" title="Minimumun altında">1</span></a></li><li><a href="finans.html" class="finans-l"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M7 3v14M7 17c5 0 8-3 8-7M4 9l7-3M4 12l7-3"/></svg><span>Finans</span><span class="say hata yalniz-para" title="Geciken ödeme">2</span><span class="kilit yalniz-bakimci">kapalı</span></a></li><li class="grup"><a href="mobil.html"><svg width="18" height="18" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="6" y="2" width="8" height="16" rx="1.5"/><path d="M9 15h2"/></svg><span>Tablet ve telefon</span></a></li></ul>
+  <div class="kim"><b id="kim-ad">Ali Bey</b><span id="kim-rol">Yönetici</span></div>
+</aside>
+<div class="perde" data-menu-kapat></div>
+<div class="ana">
+<header class="ust">
+  <button class="menu-ac" type="button" aria-controls="menu" aria-expanded="false" aria-label="Menüyü aç">
+    <svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg>
+  </button>
+  <span class="marka-k gizle-masa">Ege Motors</span>
+  <form class="ara" role="search" action="araclar.html">
+    <svg width="16" height="16" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><circle cx="8.5" cy="8.5" r="5.5"/><path d="M13 13l4 4"/></svg>
+    <label class="sr" for="plaka-ara">Plaka, müşteri ya da sözleşme no ara</label>
+    <input id="plaka-ara" name="q" type="search" placeholder="Plaka, müşteri, sözleşme no" autocomplete="off">
+    <kbd title="Kısayol">/</kbd>
+  </form>
+  <span class="bosluk"></span>
+  <span class="saat">03.12.2026 Perşembe 14:32</span>
+  <label class="rol"><span>Görünüm</span>
+    <select id="rol" aria-label="Rol görünümü">
+      <option value="yonetici">Yönetici</option>
+      <option value="muhasebe">Muhasebe</option>
+      <option value="bakimci">Bakımcı</option>
+    </select>
+  </label>
+</header>
+<section class="sayac" aria-label="Filo sayacı">
+  <div class="sayac-ust">
+    <a class="hucre" href="araclar.html#kirada"><span class="deger">36</span><span class="ad"><span class="d d-kira">Kirada</span></span></a>
+    <a class="hucre" href="araclar.html#musait"><span class="deger">6</span><span class="ad"><span class="d d-musait">Müsait</span></span></a>
+    <a class="hucre" href="araclar.html#rezerve"><span class="deger">2</span><span class="ad"><span class="d d-rez">Rezerve</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">3</span><span class="ad"><span class="d d-bakim">Bakımda</span></span></a>
+    <a class="hucre" href="bakim.html"><span class="deger">1</span><span class="ad"><span class="d d-ariza">Arızalı</span></span></a>
+    <a class="hucre" href="kiralamalar.html"><span class="deger">1 / 1</span><span class="ad">Bugün teslim / iade</span></a>
+    <div class="hucre"><span class="deger">%75</span><span class="ad">Doluluk <small>(36 / 48)</small></span></div>
+    <a class="hucre sag yalniz-para" href="finans.html"><span class="deger hata-y">2</span><span class="ad">Geciken ödeme</span></a>
+    <a class="hucre para-h yalniz-para" href="finans.html"><span class="deger num">45.500 TL</span><span class="ad">Aralık açık alacak</span></a>
+  </div>
+  <div class="filo-serit" role="img" aria-label="Hizmetteki 48 araç: 36 kirada, 6 müsait, 2 rezerve, 3 bakımda, 1 arızalı"><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="k"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="m"></i><i class="z"></i><i class="z"></i><i class="b"></i><i class="b"></i><i class="b"></i><i class="a"></i><span>Her kare bir araç, son güncelleme 14:32</span></div>
+</section>
+<main class="icerik" id="icerik">
+<div class="baslik">
+  <h1>Bakım<span class="alt">İş emri yok: plakayı yaz, yapılan işi yaz. Stoktan seçilen parça stoktan düşer.</span></h1>
+  <div class="eylemler">
+    <div class="secim" aria-label="Görünüm" data-grup>
+      <button type="button" data-rol-sec="yonetici" aria-pressed="true" onclick="document.getElementById('rol').value='yonetici';document.getElementById('rol').dispatchEvent(new Event('change'))">Yönetici gibi gör</button>
+      <button type="button" data-rol-sec="bakimci" aria-pressed="false" onclick="document.getElementById('rol').value='bakimci';document.getElementById('rol').dispatchEvent(new Event('change'))">Bakımcı gibi gör</button>
+    </div>
+  </div>
+</div>
+
+<div class="bilgi-kutu yalniz-bakimci" style="margin-bottom:14px">Bakımcı görünümü: parça ve işçilik tutarları gizlidir, kira ve müşteri borcu görünmez. Usta Hakan yalnız ne takıldığını ve km'yi girer.</div>
+
+<div class="masa genis">
+  <section class="panel">
+    <div class="panel-b"><h2>Bakım gir</h2><span class="say">Yapan: Usta Hakan</span></div>
+    <div class="panel-g">
+      <div class="form-iz">
+        <div class="alan"><label for="b-plaka">Plaka</label><input id="b-plaka" class="plaka" value="34 EGM 105" autofocus></div>
+        <div class="alan g2"><span class="et">Araç</span>
+          <div style="min-height:38px;display:flex;align-items:center;gap:10px;flex-wrap:wrap">
+            <b>Honda Dio 110</b> <span class="muted">2023, kırmızı, son km 27.250</span> <span class="d d-bakim">Bakımda</span>
+          </div>
+        </div>
+        <div class="alan"><label for="b-km">Bakım km</label><input id="b-km" class="num" inputmode="numeric" value="27.640"></div>
+      </div>
+
+      <table class="tablo kartlas" style="margin-top:14px;border:1px solid var(--line)">
+        <thead><tr><th>Kalem</th><th>Kaynak</th><th class="r">Adet</th><th class="r">Tutar</th><th>Ömür</th><th></th></tr></thead>
+        <tbody>
+          <tr><td class="bas">Arka lastik 90/90-10</td><td data-e="Kaynak">Stoktan <span class="muted">(stok 4 → 3)</span></td><td class="r num" data-e="Adet">1</td><td class="r num" data-e="Tutar"><span class="para">1.450 TL</span></td><td data-e="Ömür">12.000 km</td><td class="r tam"><button class="btn kucuk tehlike" type="button">Sil</button></td></tr>
+          <tr><td class="bas">Dio arka balata</td><td data-e="Kaynak">Stoktan <span class="hata-y">(stok 3 → 2, min 5)</span></td><td class="r num" data-e="Adet">1</td><td class="r num" data-e="Tutar"><span class="para">420 TL</span></td><td data-e="Ömür">8.000 km</td><td class="r tam"><button class="btn kucuk tehlike" type="button">Sil</button></td></tr>
+          <tr><td class="bas">İşçilik</td><td data-e="Kaynak">Atölye</td><td class="r num" data-e="Adet">1</td><td class="r num" data-e="Tutar"><span class="para">600 TL</span></td><td data-e="Ömür" class="muted">Yok</td><td class="r tam"><button class="btn kucuk tehlike" type="button">Sil</button></td></tr>
+        </tbody>
+        <tfoot><tr><td class="bas">Bakım toplamı</td><td class="yok-tel"></td><td class="yok-tel"></td><td class="r num" data-e="Toplam"><span class="para">2.470 TL</span></td><td class="yok-tel"></td><td class="yok-tel"></td></tr></tfoot>
+      </table>
+      <div class="eylemler" style="margin-top:10px">
+        <button class="btn" type="button">Stoktan parça seç</button>
+        <button class="btn" type="button">Dışarıdan alınan parça yaz</button>
+        <button class="btn" type="button">Fatura ya da fotoğraf ekle</button>
+      </div>
+
+      <div class="form-iz" style="margin-top:16px">
+        <div class="alan g2"><label for="b-not">Sonraki bakımda yapılacak</label><input id="b-not" value="Ön balata kontrol edilecek, ön lastik 2.000 km sonra değişecek"></div>
+        <div class="alan"><label for="b-skm">Sonraki bakım km</label><input id="b-skm" class="num" value="30.640"></div>
+        <div class="alan"><label for="b-str">ya da tarih</label><input id="b-str" class="num" value="03.03.2027"></div>
+      </div>
+
+      <div style="display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin-top:16px;padding-top:14px;border-top:1px solid var(--line-2)">
+        <span class="et" style="font-size:13px;color:var(--ink-2)">Araç durumu</span>
+        <div class="secim" data-grup>
+          <button type="button" aria-pressed="false">Müsait</button>
+          <button type="button" aria-pressed="true">Bakımda</button>
+          <button type="button" aria-pressed="false">Kullanım dışı</button>
+        </div>
+        <span class="bosluk" style="flex:1"></span>
+        <button class="btn ana-b" type="button">Bakımı kaydet</button>
+      </div>
+    </div>
+  </section>
+
+  <div>
+    <section class="panel">
+      <div class="panel-b"><h2>Yaklaşan bakımlar</h2><span class="say">km'ye göre</span></div>
+      <table class="tablo kartlas">
+        <thead><tr><th>Plaka</th><th class="r">Şimdi</th><th class="r">Bakım</th><th class="r">Kalan</th></tr></thead>
+        <tbody>
+          <tr><td class="bas"><span class="plaka">34 EGM 102</span> <span class="model">PCX</span></td><td class="r num" data-e="Şimdi">21.050</td><td class="r num" data-e="Bakım">21.000</td><td class="r num" data-e="Kalan"><span class="hata-y">50 geçti</span></td></tr>
+          <tr><td class="bas"><span class="plaka">34 EGM 109</span> <span class="model">NMAX</span></td><td class="r num" data-e="Şimdi">28.900</td><td class="r num" data-e="Bakım">30.000</td><td class="r num" data-e="Kalan"><span class="uyari-y">1.100</span></td></tr>
+          <tr><td class="bas"><span class="plaka">34 EGM 103</span> <span class="model">PCX</span></td><td class="r num" data-e="Şimdi">34.880</td><td class="r num" data-e="Bakım">36.000</td><td class="r num" data-e="Kalan"><span class="uyari-y">1.120</span></td></tr>
+          <tr><td class="bas"><a class="plaka" href="arac.html">34 EGM 101</a> <span class="model">PCX</span></td><td class="r num" data-e="Şimdi">18.420</td><td class="r num" data-e="Bakım">21.000</td><td class="r num" data-e="Kalan">2.580</td></tr>
+          <tr><td class="bas"><span class="plaka">34 AEG 513</span> <span class="model">Doblo</span></td><td class="r num" data-e="Şimdi">121.700</td><td class="r num" data-e="Bakım">125.000</td><td class="r num" data-e="Kalan">3.300</td></tr>
+          <tr><td class="bas"><span class="plaka">34 AEG 512</span> <span class="model">Doblo</span></td><td class="r num" data-e="Şimdi">96.400</td><td class="r num" data-e="Bakım">100.000</td><td class="r num" data-e="Kalan">3.600</td></tr>
+        </tbody>
+      </table>
+    </section>
+
+    <section class="panel">
+      <div class="panel-b"><h2>Son bakımlar</h2></div>
+      <table class="tablo kartlas">
+        <thead><tr><th>Tarih, plaka</th><th>İş</th><th class="r">Tutar</th></tr></thead>
+        <tbody>
+          <tr><td class="bas"><span class="num">02.12.2026</span><br><span class="plaka">34 EGM 108</span></td><td class="tam" data-e="İş">Şanzıman kayışı, dışarıdan alındı (elle yazıldı)</td><td class="r num" data-e="Tutar"><span class="para">1.850 TL</span></td></tr>
+          <tr><td class="bas"><span class="num">14.11.2026</span><br><span class="plaka">34 EGM 101</span></td><td class="tam" data-e="İş">Periyodik: yağ 1 lt, yağ filtresi, hava filtresi</td><td class="r num" data-e="Tutar"><span class="para">1.140 TL</span></td></tr>
+          <tr><td class="bas"><span class="num">11.11.2026</span><br><span class="plaka">34 EGM 109</span></td><td class="tam" data-e="İş">Ön lastik, Kartal Lastik</td><td class="r num" data-e="Tutar"><span class="para">1.520 TL</span></td></tr>
+        </tbody>
+      </table>
+    </section>
+  </div>
+</div>
+
+</main>
+<footer class="alt-bilgi">Tasarım önizlemesi · Webizmo</footer>
+</div>
+</div>
+<nav class="alt-nav" aria-label="Hızlı menü"><a href="index.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M3 3h6v8H3zM11 3h6v5h-6zM11 10h6v7h-6zM3 13h6v4H3z"/></svg><span>Panel</span></a><a href="araclar.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><circle cx="5" cy="14" r="3"/><circle cx="15" cy="14" r="3"/><path d="M5 14l3-6h4l3 6M12 8l-1-3h-2"/></svg><span>Araçlar</span></a><a href="kiralama-yeni.html"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 4v12M4 10h12"/></svg><span>Kirala</span></a><a href="bakim.html" aria-current="page"><svg width="22" height="22" viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M13.5 3.5a4 4 0 00-5 5L3 14l3 3 5.5-5.5a4 4 0 005-5l-2.5 2.5-2.5-.5-.5-2.5z"/></svg><span>Bakım</span></a><button type="button" class="menu-ac2" aria-controls="menu"><svg width="22" height="22" viewBox="0 0 22 22" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true"><path d="M3 6h16M3 11h16M3 16h16"/></svg><span>Menü</span></button></nav>
+<div class="ekranlar">
+  <div class="ekranlar-liste" id="ekranlar-liste" hidden><a href="index.html">Ana panel</a><a href="araclar.html">Araç listesi</a><a href="arac.html">Araç kartı (34 EGM 101)</a><a href="kiralama-yeni.html">Yeni kiralama</a><a href="kiralamalar.html">Aktif kiralamalar</a><a href="iade.html">İade al</a><a href="bakim.html" aria-current="page">Bakım</a><a href="stok.html">Stok</a><a href="finans.html">Finans</a><a href="mobil.html">Tablet ve telefon</a><hr><a href="../index.html">Tüm seçeneklere dön</a></div>
+  <button type="button" aria-expanded="false" aria-controls="ekranlar-liste">Ekranlar</button>
+</div>
+<script src="app.js"></script>
+</body>
+</html>
